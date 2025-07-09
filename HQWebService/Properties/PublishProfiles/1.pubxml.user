@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+您 Web 项目的发布/打包进程将使用此文件。您可以通过编辑此 MSBuild 文件
+来自定义该进程的行为。若要了解与此相关的详细信息，请访问 http://go.microsoft.com/fwlink/?LinkID=208121。
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <LastUsedBuildConfiguration>Debug</LastUsedBuildConfiguration>
+    <LastUsedPlatform>Any CPU</LastUsedPlatform>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>F:\00-VNC\01-WEB</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/DBController.dll">
+      <publishTime>03/20/2021 19:57:35</publishTime>
+    </File>
+    <File Include="bin/DBController.pdb">
+      <publishTime>03/20/2021 19:57:35</publishTime>
+    </File>
+    <File Include="bin/HQWebService.dll">
+      <publishTime>03/20/2021 19:58:13</publishTime>
+    </File>
+    <File Include="bin/HQWebService.pdb">
+      <publishTime>03/20/2021 19:58:13</publishTime>
+    </File>
+    <File Include="bin/LogHelpe.dll">
+      <publishTime>03/20/2021 19:57:32</publishTime>
+    </File>
+    <File Include="bin/LogHelpe.pdb">
+      <publishTime>03/20/2021 19:57:32</publishTime>
+    </File>
+    <File Include="bin/NLog.dll">
+      <publishTime>03/16/2021 14:33:18</publishTime>
+    </File>
+    <File Include="FileService.svc">
+      <publishTime>10/25/2013 13:59:52</publishTime>
+    </File>
+    <File Include="HQDownloadService.svc">
+      <publishTime>03/15/2021 22:31:39</publishTime>
+    </File>
+    <File Include="HQUploadService.svc">
+      <publishTime>03/15/2021 22:31:39</publishTime>
+    </File>
+    <File Include="NLog.config">
+      <publishTime>03/16/2021 14:33:36</publishTime>
+    </File>
+    <File Include="PrecompiledApp.config">
+      <publishTime>03/20/2021 19:58:14</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>03/20/2021 12:42:16</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
